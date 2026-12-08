@@ -65,4 +65,4 @@ Só utilizei o ChatGPT porque a ferramenta Canvas não está mais disponível. A
 
 ## O endereço da dashboard publicada
 
-_(inserir o link aqui)_
+https://anadelvallenegocios369-boop.github.io/01_dashboard_porsche_vendas/
